@@ -27,25 +27,25 @@ types of result converters, and event listeners.
 Currently three categories of event listeners can be created; Actions, Find, Result.
 
 #### Actions
-AfterAction
-AfterExecutionPlan
-AfterJoin
-AfterProcess
-AfterQuery
-AfterVisualization
-BeforeAction
-BeforeExecutionPlan
-BeforeJoin
-BeforeProcess
-BeforeQuery
-BeforeVisualization
+* AfterAction
+* AfterExecutionPlan
+* AfterJoin
+* AfterProcess
+* AfterQuery
+* AfterVisualization
+* BeforeAction
+* BeforeExecutionPlan
+* BeforeJoin
+* BeforeProcess
+* BeforeQuery
+* BeforeVisualization
 
 #### Find
-AfterFind
-BeforeFind
+* AfterFind
+* BeforeFind
 
 #### Result
-AfterGetResult
-AfterSaveResult
-BeforeGetResult
-BeforeSaveResult
+* AfterGetResult
+* AfterSaveResult
+* BeforeGetResult
+* BeforeSaveResult
