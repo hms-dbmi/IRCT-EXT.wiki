@@ -7,7 +7,7 @@ Data Converters. These can be simple formats such as CSV, or more complicated XL
 formats.
 
 ## Installation
-1. Run the latest version of the ResultDataConverters.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/ResultDataConverters.sql).
+1. Download the latest version of the ResultDataConverters.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/ResultDataConverters.sql).
 
 2. Run the sql script against the IRCT DB.
 3. Restart the IRCT

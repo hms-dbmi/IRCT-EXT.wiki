@@ -7,7 +7,7 @@ defined by the UMLS. Currently this event listers only supports Oracle instances
 Will run if the user to set the find search value of umls to True.
 
 ## Installation
-1. Run the latest version of the UMLSSynonym.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/UMLSSynonym.sql).
+1. Download the latest version of the UMLSSynonym.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/UMLSSynonym.sql).
 
 2. Edit the following script parameters:
   * jdbcDriverName - The name of the JDBC driver

@@ -7,7 +7,7 @@ Will run if the user to set the find search value of capitalization to True.
 
 
 ## Installation
-1. Run the latest version of the Capitalization.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/Capitalization.sql).
+1. Download the latest version of the Capitalization.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/Capitalization.sql).
 
 2. Edit the following script parameters:
   * allCaps - Creates an additional all capitalized find term from the passed in term True/False

@@ -7,7 +7,7 @@ and if it is not then it retrieves it from the S3 server. Currently this require
 instance to be setup to support instance profile credentials.
 
 ## Installation
-1. Run the latest version of the AWS-S3.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/AWS-S3.sql).
+1. Download the latest version of the AWS-S3.sql script which can be found [here](https://github.com/hms-dbmi/IRCT-EXT/blob/master/src/main/resources/AWS-S3.sql).
 
 2. Edit the following script parameters:
   * Bucket Name - Name of the bucket to save into
